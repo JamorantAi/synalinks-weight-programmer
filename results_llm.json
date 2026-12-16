@@ -1,0 +1,16 @@
+{
+  "zero_shot_valid": 0.455,
+  "deterministic": {
+    "train": 1.0,
+    "valid": 1.0,
+    "evaluations": 300,
+    "llm_calls": 0
+  },
+  "llm": {
+    "error": "RuntimeError: set OPENROUTER_API_KEY (free tier) in env; no key in code",
+    "model": "meta-llama/llama-3.3-70b-instruct:free",
+    "llm_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  }
+}
