@@ -30,7 +30,7 @@ disjoint seeds. Honest note: toy data — proves machinery, not a benchmark.
 |---|---|---|---|
 | zero-shot | 0 | 0.455 | 0 |
 | deterministic proposer | 300 | 1.000 | 0 |
-| real LLM proposer | ≤20 (19 calls) | see `results_llm.json` | calls+tokens in `results_llm.json` |
+| real LLM proposer | not yet run (0 calls; no key in env at experiment time, see `results_llm.json`) | — | 0 calls, 0 tokens |
 
 ## Run
 ```bash
@@ -41,5 +41,4 @@ OPENROUTER_API_KEY=... python3 experiment_llm.py 20   # real LLM arm
 ```
 
 ## License
-Apache-2.0 (see LICENSE; select Apache License 2.0 template when
-creating the public GitHub repo so the full text is attached).
+Apache-2.0 (see LICENSE).
